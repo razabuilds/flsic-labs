@@ -1,0 +1,1489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Flasic Labs — Connected Campus Ecosystem &amp; JITSAMS</title>
+  <meta name="description" content="Flasic Labs builds JITSAMS, an integrated college and campus management ecosystem uniting administration, faculty workflows, attendance, fees, student records, and analytics.">
+  <meta property="og:title" content="Flasic Labs — One Campus. Everything Connected.">
+  <meta property="og:description" content="Bring classrooms, faculty, attendance, fees, and campus administration into one intelligent ecosystem with JITSAMS.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="flasic-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <script>
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('js-motion');
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav wrap" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Flasic Labs Home">
+        <img src="flasic-logo.png" alt="Flasic Labs" width="61" height="64" decoding="async">
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#platform" data-nav="platform">Platform</a>
+        <a href="#solutions" data-nav="solutions">Solutions</a>
+        <a href="#features" data-nav="features">Features</a>
+        <a href="#about" data-nav="about">About</a>
+        <a href="#contact" data-nav="contact">Contact</a>
+        <a class="btn btn-primary nav-mobile-cta" href="https://jitsams.vercel.app/" target="_blank" rel="noopener noreferrer">Open JITSAMS <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="https://jitsams.vercel.app/" target="_blank" rel="noopener noreferrer">
+          Open JITSAMS
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO SECTION -->
+    <section class="hero" id="home" aria-labelledby="heroHeading">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-glow"></div>
+        <div class="hero-grid-pattern"></div>
+      </div>
+
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow hero-anim" style="--d: 0ms">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            THE CONNECTED CAMPUS ECOSYSTEM
+          </div>
+          <h1 id="heroHeading" class="hero-anim" style="--d: 80ms">
+            One campus.<br>
+            <span class="text-blue">Everything connected.</span>
+          </h1>
+          <p class="hero-lead hero-anim" style="--d: 160ms">
+            From classrooms to administration, bring your entire institution into one intelligent ecosystem. JITSAMS unifies attendance, faculty workflows, fee operations, and student records.
+          </p>
+          <div class="hero-actions hero-anim" style="--d: 240ms">
+            <a class="btn btn-primary" href="#platform">
+              Explore the platform
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="https://jitsams.vercel.app/" target="_blank" rel="noopener noreferrer">
+              Open JITSAMS
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+          <div class="hero-trust hero-anim" style="--d: 320ms">
+            <span class="trust-pill">Product Preview · JITSAMS</span>
+            <span>Built for administrators, faculty, students &amp; parents</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" id="heroVisual">
+          <div class="dash-ambient-glow" aria-hidden="true"></div>
+          <div class="dashboard-frame hero-panel-anim" id="heroDashboard" aria-label="JITSAMS Campus Dashboard Preview">
+            <div class="dash-topbar">
+              <div class="dash-window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="dash-title">JITSAMS · Campus Workspace</div>
+              <div class="dash-status">
+                <span class="status-dot" aria-hidden="true"></span>
+                Demo view
+              </div>
+            </div>
+
+            <div class="dash-layout">
+              <aside class="dash-sidebar" aria-label="Dashboard preview sections">
+                <button class="dash-nav-item active" type="button" data-hero-nav="Overview">Overview</button>
+                <button class="dash-nav-item" type="button" data-hero-nav="Attendance">Attendance</button>
+                <button class="dash-nav-item" type="button" data-hero-nav="Faculty">Faculty</button>
+                <button class="dash-nav-item" type="button" data-hero-nav="Students">Students</button>
+                <button class="dash-nav-item" type="button" data-hero-nav="Fees">Fees</button>
+                <button class="dash-nav-item" type="button" data-hero-nav="Reports">Reports</button>
+              </aside>
+
+              <div class="dash-content">
+                <div class="dash-kpis">
+                  <div class="kpi-card dash-widget" style="--wd: 420ms">
+                    <span class="kpi-label">Attendance Rate</span>
+                    <strong class="kpi-value" data-count="92.4" data-decimals="1" data-suffix="%">92.4%</strong>
+                    <div class="kpi-mini-bar" aria-hidden="true"><span style="--kw: 92.4%"></span></div>
+                    <span class="kpi-meta positive">Across active sections</span>
+                  </div>
+                  <div class="kpi-card dash-widget" style="--wd: 500ms">
+                    <span class="kpi-label">Fee Collection</span>
+                    <strong class="kpi-value" data-count="84.0" data-decimals="1" data-suffix="%">84.0%</strong>
+                    <div class="kpi-mini-bar" aria-hidden="true"><span style="--kw: 84%"></span></div>
+                    <span class="kpi-meta">Semester cycle</span>
+                  </div>
+                  <div class="kpi-card dash-widget" style="--wd: 580ms">
+                    <span class="kpi-label">Faculty Logs</span>
+                    <strong class="kpi-value" data-count="18" data-decimals="0" data-suffix=" / 20">18 / 20</strong>
+                    <span class="kpi-meta kpi-live-meta"><i class="kpi-live-dot" aria-hidden="true"></i>Sessions recorded</span>
+                  </div>
+                </div>
+
+                <div class="dash-charts-row">
+                  <div class="dash-box dash-widget" style="--wd: 640ms">
+                    <div class="dash-box-head">
+                      <span>Department Attendance</span>
+                      <span class="dash-tag">Sample</span>
+                    </div>
+                    <div class="bar-chart" id="heroBarChart">
+                      <div class="bar-tooltip" id="heroBarTooltip" role="status" aria-live="polite"></div>
+                      <div class="bar-col" tabindex="0" data-dept="CSE" data-val="78%"><span class="bar-fill" style="--h: 78%; --bd: 660ms"></span><small>CSE</small></div>
+                      <div class="bar-col" tabindex="0" data-dept="ECE" data-val="88%"><span class="bar-fill" style="--h: 88%; --bd: 720ms"></span><small>ECE</small></div>
+                      <div class="bar-col" tabindex="0" data-dept="EEE" data-val="72%"><span class="bar-fill" style="--h: 72%; --bd: 780ms"></span><small>EEE</small></div>
+                      <div class="bar-col" tabindex="0" data-dept="IT" data-val="94%"><span class="bar-fill" style="--h: 94%; --bd: 840ms"></span><small>IT</small></div>
+                      <div class="bar-col" tabindex="0" data-dept="MECH" data-val="81%"><span class="bar-fill" style="--h: 81%; --bd: 900ms"></span><small>MECH</small></div>
+                      <div class="bar-col" tabindex="0" data-dept="CIVIL" data-val="85%"><span class="bar-fill" style="--h: 85%; --bd: 960ms"></span><small>CIVIL</small></div>
+                    </div>
+                  </div>
+
+                  <div class="dash-box dash-box-ring dash-widget" style="--wd: 720ms">
+                    <div class="dash-box-head">
+                      <span>Term Progress</span>
+                    </div>
+                    <div class="ring-wrap">
+                      <svg class="ring-svg" viewBox="0 0 84 84" aria-hidden="true">
+                        <circle class="ring-track" cx="42" cy="42" r="34" />
+                        <circle class="ring-fill" cx="42" cy="42" r="34" style="--p: 84" />
+                      </svg>
+                      <div class="ring-center">
+                        <strong data-count="84" data-decimals="0" data-suffix="%">84%</strong>
+                        <span>Cleared</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="dash-activity dash-widget" style="--wd: 780ms">
+                  <div class="activity-row">
+                    <span class="activity-dot"></span>
+                    <span class="activity-text">Faculty Workspace · Timetable &amp; Teaching Diary synced</span>
+                    <span class="activity-badge">Active</span>
+                  </div>
+                  <div class="activity-row">
+                    <span class="activity-dot blue"></span>
+                    <span class="activity-text">Student Records · Unified academic &amp; parent portal</span>
+                    <span class="activity-badge">Connected</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="float-card float-top hero-float-anim" id="heroFloatTop" style="--fd: 850ms" aria-hidden="true">
+            <span class="float-label"><i class="float-pulse-amber"></i>Pending Attendance</span>
+            <strong>2 Classes</strong>
+            <span class="float-sub">Reminder ready for faculty</span>
+          </div>
+
+          <div class="float-card float-bottom hero-float-anim" id="heroFloatBottom" style="--fd: 960ms" aria-hidden="true">
+            <span class="float-dot"></span>
+            <div>
+              <strong>Parent &amp; Student Portal</strong>
+              <span>Unified JITSAMS access</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CINEMATIC PRODUCT SHOWCASE -->
+    <section class="section showcase-section" id="showcase" aria-labelledby="showcaseHeading">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <div class="eyebrow">INSIDE FLASIC LABS AMS</div>
+          <h2 id="showcaseHeading">Experience the actual workspace<br><span class="text-blue">in motion.</span></h2>
+          <p>Watch how administrators, faculty, and accounts teams move through daily operations—from live campus turnout and attendance marking to class transfers and fee audits.</p>
+        </div>
+
+        <div class="showcase-controls reveal" role="tablist" aria-label="Product showcase scenes">
+          <button class="scene-pill active" type="button" role="tab" aria-selected="true" data-scene="0">
+            <span class="scene-num">01</span> Admin Dashboard
+          </button>
+          <button class="scene-pill" type="button" role="tab" aria-selected="false" data-scene="1">
+            <span class="scene-num">02</span> Faculty &amp; Attendance
+          </button>
+          <button class="scene-pill" type="button" role="tab" aria-selected="false" data-scene="2">
+            <span class="scene-num">03</span> Timetable &amp; Transfer
+          </button>
+          <button class="scene-pill" type="button" role="tab" aria-selected="false" data-scene="3">
+            <span class="scene-num">04</span> Fees &amp; Accounts
+          </button>
+          <button class="scene-play-btn" type="button" id="showcasePlayBtn" aria-label="Pause showcase animation" title="Pause / Play">
+            <span id="showcasePlayIcon">❚❚</span>
+            <span id="showcasePlayText">Auto-play</span>
+          </button>
+        </div>
+
+        <div class="browser-frame reveal" id="showcaseFrame" aria-label="Flasic Labs AMS Interactive Browser Showcase">
+          <!-- Browser Chrome -->
+          <div class="browser-chrome">
+            <div class="browser-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="browser-url">
+              <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M4.5 7V5a3.5 3.5 0 1 1 7 0v2m-8 0h9a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1h-9a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+              </svg>
+              <span>app.flasiclabs.com/<em id="showcaseUrlPath">admin/dashboard</em></span>
+            </div>
+            <div class="browser-role-chip" id="showcaseRoleChip">Admin Portal</div>
+          </div>
+
+          <!-- App Shell -->
+          <div class="ams-shell" id="amsShell">
+            <!-- Animated Cursor & Click Ripple -->
+            <div class="demo-cursor" id="demoCursor" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M5 3L19 12L12.5 13.8L9.5 20L5 3Z" fill="#0A1730" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round"/>
+              </svg>
+              <span class="demo-ripple" id="demoRipple"></span>
+            </div>
+
+            <!-- Authentic Sidebar -->
+            <aside class="ams-sidebar" aria-label="Flasic Labs Portal Navigation">
+              <div class="ams-brand-row">
+                <img src="flasic-logo.png" alt="" width="24" height="25" aria-hidden="true">
+                <div>
+                  <strong>Flasic Labs</strong>
+                  <small>Admin Portal</small>
+                </div>
+              </div>
+
+              <div class="ams-nav-group">
+                <span class="ams-nav-label">OVERVIEW</span>
+                <button class="ams-nav-btn active" type="button" data-ams-nav="0">Dashboard</button>
+                <button class="ams-nav-btn" type="button" data-ams-nav="0">Attendance Report</button>
+              </div>
+
+              <div class="ams-nav-group">
+                <span class="ams-nav-label">ACADEMICS</span>
+                <button class="ams-nav-btn" type="button" data-ams-nav="1">Faculty Tracker</button>
+                <button class="ams-nav-btn" type="button" data-ams-nav="2">Time Tables</button>
+                <button class="ams-nav-btn" type="button" data-ams-nav="1">Mid Marks</button>
+              </div>
+
+              <div class="ams-nav-group">
+                <span class="ams-nav-label">DIRECTORY</span>
+                <button class="ams-nav-btn" type="button" data-ams-nav="0">Students</button>
+                <button class="ams-nav-btn" type="button" data-ams-nav="1">Faculty</button>
+                <button class="ams-nav-btn" type="button" data-ams-nav="0">
+                  Broadcast
+                  <span class="ams-badge-red">3</span>
+                </button>
+              </div>
+
+              <div class="ams-nav-group">
+                <span class="ams-nav-label">FINANCE</span>
+                <button class="ams-nav-btn" type="button" data-ams-nav="3">Fees</button>
+              </div>
+
+              <div class="ams-sidebar-footer">
+                <span class="ams-avatar">SA</span>
+                <div>
+                  <strong>System Admin</strong>
+                  <small>admin@flasiclabs.com</small>
+                </div>
+              </div>
+            </aside>
+
+            <!-- Main Canvas -->
+            <div class="ams-main">
+              <!-- Top App Bar -->
+              <div class="ams-topbar">
+                <div class="ams-topbar-left">
+                  <strong id="amsPageTitle">Flasic Labs Admin</strong>
+                  <span id="amsPageSub">Dashboard</span>
+                </div>
+                <div class="ams-topbar-right">
+                  <span class="ams-zoom-pill">− 100% +</span>
+                  <span class="ams-bell">🔔 <b>3</b></span>
+                </div>
+              </div>
+
+              <!-- Skeleton Shimmer Overlay during transitions -->
+              <div class="ams-skeleton" id="amsSkeleton" aria-hidden="true">
+                <div class="skel-bar lg"></div>
+                <div class="skel-grid"><span></span><span></span><span></span></div>
+                <div class="skel-bar xl"></div>
+              </div>
+
+              <!-- SCENE 0: Admin Dashboard -->
+              <div class="ams-scene active" data-ams-scene="0">
+                <div class="ams-head-card">
+                  <div>
+                    <h3>Admin Dashboard</h3>
+                    <p>Campus-wide attendance overview and student health distribution</p>
+                  </div>
+                  <div class="ams-head-btns">
+                    <span class="ams-btn-ghost">↻ Refresh</span>
+                    <span class="ams-btn-indigo">Full Report</span>
+                  </div>
+                </div>
+
+                <div class="ams-alert-strip">
+                  <span class="ams-alert-tag">3 NEW MESSAGES</span>
+                  <span class="ams-btn-indigo sm">View →</span>
+                </div>
+
+                <div class="ams-pulse-card">
+                  <div class="ams-pulse-head">
+                    <span class="pulse-title"><i class="pulse-dot"></i> Live Campus Operations Pulse</span>
+                    <span class="pulse-pill">Active Academic Sessions</span>
+                  </div>
+                  <div class="ams-pulse-rows">
+                    <div class="pulse-row">
+                      <span>Conducted Today</span>
+                      <strong>13 <small>classes</small></strong>
+                    </div>
+                    <div class="pulse-row">
+                      <span>Students Present</span>
+                      <strong class="emerald">281 <small>/ 669 marked</small></strong>
+                    </div>
+                    <div class="pulse-row">
+                      <span>Today's Turnout Rate</span>
+                      <strong>42%</strong>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="ams-kpi-4">
+                  <div class="ams-kpi">
+                    <small>TOTAL STUDENTS</small>
+                    <strong>1,211</strong>
+                    <span>8 active branches</span>
+                  </div>
+                  <div class="ams-kpi">
+                    <small>TOTAL FACULTY</small>
+                    <strong>69</strong>
+                    <span>57 assigned · 12 free</span>
+                  </div>
+                  <div class="ams-kpi">
+                    <small>CLASS ALLOCATIONS</small>
+                    <strong>275</strong>
+                    <span>140 subjects · 30 timetables</span>
+                  </div>
+                  <div class="ams-kpi">
+                    <small>AT-RISK (&lt;75%)</small>
+                    <strong class="rose">379</strong>
+                    <span>Campus avg: 45%</span>
+                  </div>
+                </div>
+
+                <div class="ams-trend-card">
+                  <div class="ams-trend-head">
+                    <div>
+                      <strong>Attendance Trajectory &amp; Trends</strong>
+                      <span class="trend-badge-rose">↘ -18% Decreasing</span>
+                    </div>
+                    <div class="ams-toggle-group">
+                      <span class="active">Bar</span>
+                      <span>Line</span>
+                    </div>
+                  </div>
+                  <div class="ams-bar-stage">
+                    <div class="ams-bars">
+                      <div class="ams-bar" style="--h: 52%"><span>19 Nov</span></div>
+                      <div class="ams-bar" style="--h: 40%"><span>20 Nov</span></div>
+                      <div class="ams-bar" style="--h: 26%"><span>21 Nov</span></div>
+                      <div class="ams-bar" style="--h: 64%"><span>24 Nov</span></div>
+                      <div class="ams-bar" style="--h: 27%"><span>26 Nov</span></div>
+                      <div class="ams-bar" style="--h: 61%"><span>27 Nov</span></div>
+                      <div class="ams-bar focus-bar" id="amsFocusBar" style="--h: 45%"><span>28 Nov</span></div>
+                    </div>
+                    <div class="ams-bar-tooltip" id="amsBarTooltip">
+                      <strong>28 Nov</strong>
+                      <div><span>Attendance Rate:</span> <b>42%</b></div>
+                      <div><span>Present:</span> <b class="emerald">281</b></div>
+                      <div><span>Absent:</span> <b class="rose">388</b></div>
+                      <div><span>Total Marked:</span> <b>669</b></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SCENE 1: Faculty Portal & Attendance Marking -->
+              <div class="ams-scene" data-ams-scene="1" hidden>
+                <div class="ams-head-card">
+                  <div>
+                    <h3>Faculty Portal · Today Classes</h3>
+                    <p>Conduct sessions and track daily roll-call attendance</p>
+                  </div>
+                  <div class="ams-head-btns">
+                    <span class="ams-hod-badge">👑 HOD</span>
+                    <span class="ams-btn-indigo">+ Extra</span>
+                  </div>
+                </div>
+
+                <div class="ams-kpi-4">
+                  <div class="ams-kpi">
+                    <small>ASSIGNED CLASSES</small>
+                    <strong>4</strong>
+                    <span>Active semester</span>
+                  </div>
+                  <div class="ams-kpi">
+                    <small>ENROLLED STUDENTS</small>
+                    <strong>151</strong>
+                    <span>Across sections</span>
+                  </div>
+                  <div class="ams-kpi">
+                    <small>TODAY'S SESSIONS</small>
+                    <strong id="facSessionCount">0/1</strong>
+                    <span id="facSessionSub">1 pending</span>
+                  </div>
+                  <div class="ams-kpi">
+                    <small>ATTENDANCE RATE</small>
+                    <strong class="emerald">70%</strong>
+                    <span>Department avg</span>
+                  </div>
+                </div>
+
+                <div class="ams-class-card" id="facClassCard">
+                  <div class="ams-class-top">
+                    <div>
+                      <span class="ams-chip-soft">CSE · Year 3 (Sem 1) · Sec A2</span>
+                      <h4>Computer Networks</h4>
+                      <small>Code: J2250537 · Room A-124 · 02:20PM–03:10PM</small>
+                    </div>
+                    <span class="ams-status-pill pending" id="facStatusPill">Pending</span>
+                  </div>
+                  <div class="ams-class-actions">
+                    <button class="ams-btn-indigo" type="button" id="facMarkBtn">Mark Attendance →</button>
+                    <span class="ams-btn-ghost">Logs</span>
+                    <span class="ams-btn-ghost">Teaching Diary</span>
+                  </div>
+                </div>
+
+                <div class="ams-diary-card">
+                  <div class="ams-diary-head">
+                    <strong>Teaching Diary &amp; Class Performance</strong>
+                    <span class="ams-link-text">Open Class Log Archive →</span>
+                  </div>
+                  <div class="ams-diary-row">
+                    <span class="diary-pill">Unit III</span>
+                    <div>
+                      <strong>TCP/IP Congestion Control &amp; Routing</strong>
+                      <small>Syllabus topic logged · 48 / 52 students marked</small>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SCENE 2: Timetable & Peer Transfer -->
+              <div class="ams-scene" data-ams-scene="2" hidden>
+                <div class="ams-head-card">
+                  <div>
+                    <h3>Today's Schedule · My Timetable</h3>
+                    <p>Manage weekly periods, colleague handovers, and transfer requests</p>
+                  </div>
+                  <div class="ams-head-btns">
+                    <span class="ams-btn-indigo">⇄ Transfer</span>
+                    <span class="ams-btn-ghost">Requests</span>
+                  </div>
+                </div>
+
+                <div class="ams-day-pills" aria-hidden="true">
+                  <span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span><span class="active">SAT</span>
+                </div>
+
+                <div class="ams-transfer-modal" id="amsTransferModal">
+                  <div class="ams-modal-head">
+                    <strong>Transfer Classes</strong>
+                    <span class="ams-chip-soft">Instant Peer Handover</span>
+                  </div>
+                  <div class="ams-modal-body">
+                    <div class="ams-modal-row">
+                      <span class="ams-check-box">✓</span>
+                      <div>
+                        <strong>Computer Networks</strong>
+                        <small>CSE Y3 S1 (Sec A2) · Period 6 (02:20PM–03:10PM)</small>
+                      </div>
+                    </div>
+                    <div class="ams-select-mock">
+                      <small>TRANSFER TO (COLLEAGUE)</small>
+                      <div>Dr. G. Jose Mary (CSE) <span>▾</span></div>
+                    </div>
+                    <div class="ams-modal-foot">
+                      <span class="ams-handover-note" id="amsHandoverNote">Ready to notify substitute faculty</span>
+                      <button class="ams-btn-indigo" type="button" id="amsConfirmTransferBtn">Confirm &amp; Send Transfers</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SCENE 3: Fees & Accounts Management -->
+              <div class="ams-scene" data-ams-scene="3" hidden>
+                <div class="ams-head-card">
+                  <div>
+                    <h3>Fees &amp; Accounts Management</h3>
+                    <p>Supervisory &amp; audit oversight across 4-year student fee lifecycles</p>
+                  </div>
+                  <div class="ams-head-btns">
+                    <span class="ams-audit-pill">View-Only Audit Mode</span>
+                    <span class="ams-btn-ghost">↓ Export</span>
+                  </div>
+                </div>
+
+                <div class="ams-kpi-4">
+                  <div class="ams-kpi">
+                    <small>TOTAL NET RECEIVABLES</small>
+                    <strong>₹2.53 L</strong>
+                    <span>Enrolled cohort</span>
+                  </div>
+                  <div class="ams-kpi">
+                    <small>FEES COLLECTED</small>
+                    <strong class="emerald">₹1.86 L</strong>
+                    <span>73.5% collected to date</span>
+                  </div>
+                  <div class="ams-kpi">
+                    <small>OUTSTANDING DUES</small>
+                    <strong class="rose">₹0.67 L</strong>
+                    <span>Pending installments</span>
+                  </div>
+                  <div class="ams-kpi">
+                    <small>RTF / REIMBURSEMENT</small>
+                    <strong>₹0.40 L</strong>
+                    <span>Scholarship accounts</span>
+                  </div>
+                </div>
+
+                <div class="ams-fee-ledger">
+                  <div class="ams-ledger-head">
+                    <strong>Student Dues &amp; Collections</strong>
+                    <span class="ams-chip-soft">Payment Receipts Ledger</span>
+                  </div>
+                  <div class="ams-ledger-table">
+                    <div class="ledger-row head">
+                      <span>STUDENT</span><span>FEE HEAD &amp; QUOTA</span><span>PRESCRIBED</span><span>STATUS</span>
+                    </div>
+                    <div class="ledger-row">
+                      <span><strong>AJAY · 501</strong><small>CSE · Yr 1 Sem 1</small></span>
+                      <span>Tuition Fee · Self-Financed</span>
+                      <span>₹17,500</span>
+                      <span class="ams-status-pill ok">Cleared</span>
+                    </div>
+                    <div class="ledger-row">
+                      <span><strong>NANI · 502</strong><small>CSE · Yr 1 Sem 1</small></span>
+                      <span>Tuition Fee · Management</span>
+                      <span>₹25,000</span>
+                      <span class="ams-status-pill ok">Cleared</span>
+                    </div>
+                    <div class="ledger-row">
+                      <span><strong>S. RAZA · 631</strong><small>CSM · Yr 4 Sem 1</small></span>
+                      <span>Examination &amp; Bus Fee</span>
+                      <span>₹12,500</span>
+                      <span class="ams-status-pill rose">Unpaid</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION A: THE CONNECTED CAMPUS -->
+    <section class="section section-surface" id="platform" aria-labelledby="ecosystemHeading">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <div class="eyebrow">THE CONNECTED CAMPUS</div>
+          <h2 id="ecosystemHeading">Every part of campus.<br><span class="text-blue">Finally in sync.</span></h2>
+          <p>Replace fragmented spreadsheets, paper registers, and disconnected portals with one cohesive system where every academic and administrative workflow stays aligned.</p>
+        </div>
+
+        <div class="ecosystem-shell reveal">
+          <div class="ecosystem-grid">
+            <div class="eco-nodes" role="tablist" aria-label="Campus ecosystem modules">
+              <button class="eco-node active" type="button" role="tab" aria-selected="true" data-eco="admin">
+                <span class="eco-icon">01</span>
+                <div>
+                  <strong>Administration</strong>
+                  <small>Centralized policies &amp; roles</small>
+                </div>
+              </button>
+              <button class="eco-node" type="button" role="tab" aria-selected="false" data-eco="faculty">
+                <span class="eco-icon">02</span>
+                <div>
+                  <strong>Faculty</strong>
+                  <small>Schedules, diaries &amp; classes</small>
+                </div>
+              </button>
+              <button class="eco-node" type="button" role="tab" aria-selected="false" data-eco="students">
+                <span class="eco-icon">03</span>
+                <div>
+                  <strong>Students</strong>
+                  <small>Profiles &amp; academic tracking</small>
+                </div>
+              </button>
+              <button class="eco-node" type="button" role="tab" aria-selected="false" data-eco="attendance">
+                <span class="eco-icon">04</span>
+                <div>
+                  <strong>Attendance</strong>
+                  <small>Daily &amp; location-aware logs</small>
+                </div>
+              </button>
+              <button class="eco-node" type="button" role="tab" aria-selected="false" data-eco="fees">
+                <span class="eco-icon">05</span>
+                <div>
+                  <strong>Fees</strong>
+                  <small>Installments &amp; receipts</small>
+                </div>
+              </button>
+              <button class="eco-node" type="button" role="tab" aria-selected="false" data-eco="operations">
+                <span class="eco-icon">06</span>
+                <div>
+                  <strong>Campus Operations</strong>
+                  <small>Departments &amp; parent portal</small>
+                </div>
+              </button>
+            </div>
+
+            <div class="eco-hub" aria-live="polite">
+              <svg class="eco-lines" viewBox="0 0 420 280" fill="none" aria-hidden="true">
+                <path class="eco-path" d="M40 50 C140 50, 150 140, 210 140" />
+                <path class="eco-path" d="M40 140 L210 140" />
+                <path class="eco-path" d="M40 230 C140 230, 150 140, 210 140" />
+                <path class="eco-path" d="M210 140 C270 140, 280 50, 380 50" />
+                <path class="eco-path" d="M210 140 L380 140" />
+                <path class="eco-path" d="M210 140 C270 140, 280 230, 380 230" />
+                <circle class="eco-pulse" cx="210" cy="140" r="34" />
+              </svg>
+              <div class="eco-detail-card" id="ecoDetailCard">
+                <span class="eco-badge" id="ecoBadge">Core Hub · Administration</span>
+                <h3 id="ecoTitle">Unified Institutional Control</h3>
+                <p id="ecoDesc">Configure academic years, departments, user access, and instant account recovery from a single administrative layer.</p>
+                <ul class="eco-points" id="ecoPoints">
+                  <li>Role-aware access for Staff, Students &amp; Parents</li>
+                  <li>Department &amp; section-level configuration</li>
+                  <li>Instant admin-assisted password reset support</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION B: ATTENDANCE MANAGEMENT -->
+    <section class="section" id="features" aria-labelledby="attendanceHeading">
+      <div class="wrap split-grid">
+        <div class="split-copy reveal">
+          <div class="eyebrow">ATTENDANCE MANAGEMENT</div>
+          <h2 id="attendanceHeading">Attendance without<br><span class="text-blue">the everyday chaos.</span></h2>
+          <p>Capture daily and period-wise attendance cleanly, surface pending sessions before they pile up, and support location-aware campus check-ins where configured.</p>
+
+          <div class="feature-tabs" role="tablist" aria-label="Attendance views">
+            <button class="tab-pill active" type="button" role="tab" aria-selected="true" data-att-tab="daily">Daily &amp; Class-wise</button>
+            <button class="tab-pill" type="button" role="tab" aria-selected="false" data-att-tab="pending">Pending Workflows</button>
+            <button class="tab-pill" type="button" role="tab" aria-selected="false" data-att-tab="geofence">Location-Aware Zone</button>
+          </div>
+
+          <ul class="check-list">
+            <li>Daily and period-level attendance tracking</li>
+            <li>Clear summaries across classes and departments</li>
+            <li>Pending attendance alerts for faculty follow-up</li>
+            <li>Configurable campus geofence reference zones</li>
+          </ul>
+        </div>
+
+        <div class="split-visual reveal">
+          <div class="preview-card" id="attendancePreview">
+            <div class="preview-head">
+              <div>
+                <strong id="attPreviewTitle">Daily Attendance Grid</strong>
+                <span id="attPreviewSub">Sample view · CSE Section A</span>
+              </div>
+              <span class="status-chip" id="attPreviewChip">38 / 42 Present</span>
+            </div>
+
+            <div class="att-view active" data-att-panel="daily">
+              <div class="att-matrix" aria-label="Sample attendance status grid">
+                <span class="cell p" title="Present">P</span><span class="cell p">P</span><span class="cell p">P</span><span class="cell a" title="Absent">A</span><span class="cell p">P</span><span class="cell p">P</span><span class="cell p">P</span>
+                <span class="cell p">P</span><span class="cell p">P</span><span class="cell p">P</span><span class="cell p">P</span><span class="cell l" title="Late">L</span><span class="cell p">P</span><span class="cell p">P</span>
+                <span class="cell p">P</span><span class="cell a">A</span><span class="cell p">P</span><span class="cell p">P</span><span class="cell p">P</span><span class="cell p">P</span><span class="cell p">P</span>
+                <span class="cell p">P</span><span class="cell p">P</span><span class="cell p">P</span><span class="cell p">P</span><span class="cell p">P</span><span class="cell a">A</span><span class="cell p">P</span>
+              </div>
+              <div class="att-legend">
+                <span><i class="dot p"></i> Present</span>
+                <span><i class="dot l"></i> Late</span>
+                <span><i class="dot a"></i> Absent</span>
+              </div>
+              <div class="progress-row">
+                <span>Class-wise completion</span>
+                <strong>90.5%</strong>
+              </div>
+              <div class="progress-bar"><span style="--w: 90.5%"></span></div>
+            </div>
+
+            <div class="att-view" data-att-panel="pending" hidden>
+              <div class="pending-list">
+                <div class="pending-item">
+                  <div>
+                    <strong>Data Structures · Period 3</strong>
+                    <small>CSE Sem IV · Scheduled 11:15 AM</small>
+                  </div>
+                  <span class="badge-warn">Pending</span>
+                </div>
+                <div class="pending-item">
+                  <div>
+                    <strong>Digital Logic · Period 4</strong>
+                    <small>ECE Sem III · Scheduled 12:15 PM</small>
+                  </div>
+                  <span class="badge-warn">Pending</span>
+                </div>
+                <div class="pending-item">
+                  <div>
+                    <strong>Operating Systems · Period 1</strong>
+                    <small>CSE Sem V · Submitted</small>
+                  </div>
+                  <span class="badge-ok">Recorded</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="att-view" data-att-panel="geofence" hidden>
+              <div class="geo-preview">
+                <div class="geo-ring-outer">
+                  <div class="geo-ring-inner">
+                    <div class="geo-campus-box">CAMPUS ZONE</div>
+                  </div>
+                </div>
+                <div class="geo-caption">
+                  <strong>Location-Aware Verification</strong>
+                  <p>Supports configurable campus boundaries when location-based attendance policies are enabled.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REDESIGNED 8-CAPABILITY FLASIC LABS ECOSYSTEM VISUALIZATION -->
+    <section class="section cap-hub-section" id="capabilities" aria-labelledby="capHubHeading">
+      <div class="cap-ambient" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <div class="eyebrow">UNIFIED PLATFORM ARCHITECTURE</div>
+          <h2 id="capHubHeading">Eight core capabilities.<br><span class="text-blue">One connected core.</span></h2>
+          <p>Every institutional workflow—from fee collections and geofenced attendance to role-based workspaces—flows through the central Flasic Labs platform.</p>
+        </div>
+
+        <div class="cap-stage reveal" id="capabilityStage">
+          <!-- Curved SVG Connector Paths with Gentle Flowing Light (Desktop) -->
+          <svg class="cap-svg" viewBox="0 0 1080 560" fill="none" aria-hidden="true">
+            <!-- 1. Fee & Payment Management (Top-Left) -->
+            <path class="cap-path" data-cap-base="0" d="M540 280 C430 280, 390 105, 195 105" />
+            <path class="cap-flow" data-cap-line="0" d="M540 280 C430 280, 390 105, 195 105" />
+            <!-- 2. Smart Attendance (Top-Center) -->
+            <path class="cap-path" data-cap-base="1" d="M540 280 L540 105" />
+            <path class="cap-flow" data-cap-line="1" d="M540 280 L540 105" />
+            <!-- 3. Geofence Attendance (Top-Right) -->
+            <path class="cap-path" data-cap-base="2" d="M540 280 C650 280, 690 105, 885 105" />
+            <path class="cap-flow" data-cap-line="2" d="M540 280 C650 280, 690 105, 885 105" />
+            <!-- 4. Student Information (Middle-Left) -->
+            <path class="cap-path" data-cap-base="3" d="M540 280 L195 280" />
+            <path class="cap-flow" data-cap-line="3" d="M540 280 L195 280" />
+            <!-- 5. Cloud-Connected Access (Middle-Right) -->
+            <path class="cap-path" data-cap-base="4" d="M540 280 L885 280" />
+            <path class="cap-flow" data-cap-line="4" d="M540 280 L885 280" />
+            <!-- 6. Role-Based Workspace (Bottom-Left) -->
+            <path class="cap-path" data-cap-base="5" d="M540 280 C430 280, 390 455, 195 455" />
+            <path class="cap-flow" data-cap-line="5" d="M540 280 C430 280, 390 455, 195 455" />
+            <!-- 7. Notifications & Reminders (Bottom-Center) -->
+            <path class="cap-path" data-cap-base="6" d="M540 280 L540 455" />
+            <path class="cap-flow" data-cap-line="6" d="M540 280 L540 455" />
+            <!-- 8. Campus Configuration (Bottom-Right) -->
+            <path class="cap-path" data-cap-base="7" d="M540 280 C650 280, 690 455, 885 455" />
+            <path class="cap-flow" data-cap-line="7" d="M540 280 C650 280, 690 455, 885 455" />
+          </svg>
+
+          <div class="cap-grid">
+            <!-- 1. Fee & Payment Management -->
+            <button class="cap-card" type="button" data-cap="0" style="--cd: 160ms">
+              <span class="cap-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <rect x="3" y="5" width="18" height="14" rx="3" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M3 10h18M7 15h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <div class="cap-text">
+                <strong>Fee &amp; Payment Management</strong>
+                <small>Structures, installments &amp; dues ledger</small>
+              </div>
+            </button>
+
+            <!-- 2. Smart Attendance -->
+            <button class="cap-card" type="button" data-cap="1" style="--cd: 210ms">
+              <span class="cap-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <rect x="4" y="4" width="16" height="16" rx="3" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <div class="cap-text">
+                <strong>Smart Attendance</strong>
+                <small>Daily, period &amp; class-wise tracking</small>
+              </div>
+            </button>
+
+            <!-- 3. Geofence Attendance -->
+            <button class="cap-card" type="button" data-cap="2" style="--cd: 260ms">
+              <span class="cap-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 21s-6-5.4-6-10a6 6 0 1 1 12 0c0 4.6-6 10-6 10Z" stroke="currentColor" stroke-width="1.8"/>
+                  <circle cx="12" cy="11" r="2.2" stroke="currentColor" stroke-width="1.8"/>
+                </svg>
+              </span>
+              <div class="cap-text">
+                <strong>Geofence Attendance</strong>
+                <small>Location-aware campus boundaries</small>
+              </div>
+            </button>
+
+            <!-- 4. Student Information -->
+            <button class="cap-card" type="button" data-cap="3" style="--cd: 310ms">
+              <span class="cap-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="8" r="3.5" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M5 19c1.2-3 3.8-4.5 7-4.5s5.8 1.5 7 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <div class="cap-text">
+                <strong>Student Information</strong>
+                <small>Profiles, HTNO &amp; academic records</small>
+              </div>
+            </button>
+
+            <!-- CENTRAL FLASIC LABS HUB -->
+            <div class="cap-center-hub" aria-label="Flasic Labs Central Platform">
+              <div class="cap-hub-ring" aria-hidden="true"></div>
+              <div class="cap-hub-inner">
+                <img src="flasic-logo.png" alt="Flasic Labs" width="52" height="54" loading="lazy" decoding="async">
+                <span>Unified Campus Core</span>
+              </div>
+            </div>
+
+            <!-- 5. Cloud-Connected Access -->
+            <button class="cap-card" type="button" data-cap="4" style="--cd: 360ms">
+              <span class="cap-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M7 18h10a4 4 0 0 0 .6-7.95A5.5 5.5 0 0 0 6.8 8.5 3.8 3.8 0 0 0 7 18Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <div class="cap-text">
+                <strong>Cloud-Connected Access</strong>
+                <small>Always-synced institutional data</small>
+              </div>
+            </button>
+
+            <!-- 6. Role-Based Workspace -->
+            <button class="cap-card" type="button" data-cap="5" style="--cd: 410ms">
+              <span class="cap-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <rect x="3" y="4" width="8" height="7" rx="2" stroke="currentColor" stroke-width="1.8"/>
+                  <rect x="13" y="4" width="8" height="7" rx="2" stroke="currentColor" stroke-width="1.8"/>
+                  <rect x="3" y="13" width="18" height="7" rx="2" stroke="currentColor" stroke-width="1.8"/>
+                </svg>
+              </span>
+              <div class="cap-text">
+                <strong>Role-Based Workspace</strong>
+                <small>Admin, Faculty, Student &amp; Parent views</small>
+              </div>
+            </button>
+
+            <!-- 7. Notifications & Reminders -->
+            <button class="cap-card" type="button" data-cap="6" style="--cd: 460ms">
+              <span class="cap-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M18 16H6l1.5-2.5V10a4.5 4.5 0 1 1 9 0v3.5L18 16Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                  <path d="M10 19a2 2 0 0 0 4 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <div class="cap-text">
+                <strong>Notifications &amp; Reminders</strong>
+                <small>Broadcasts, alerts &amp; pending cues</small>
+              </div>
+            </button>
+
+            <!-- 8. Campus Configuration -->
+            <button class="cap-card" type="button" data-cap="7" style="--cd: 510ms">
+              <span class="cap-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M12 3v2m0 14v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M3 12h2m14 0h2M4.9 19.1l1.4-1.4m11.4-11.4 1.4-1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <div class="cap-text">
+                <strong>Campus Configuration</strong>
+                <small>Academic years, branches &amp; policies</small>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION C: FACULTY WORKSPACE -->
+    <section class="section section-surface" id="solutions" aria-labelledby="facultyHeading">
+      <div class="wrap split-grid split-reverse">
+        <div class="split-visual reveal">
+          <div class="preview-card faculty-card">
+            <div class="preview-head">
+              <div>
+                <strong>Faculty Workspace</strong>
+                <span>Academic Day View</span>
+              </div>
+              <div class="seg-tabs" role="tablist" aria-label="Faculty workspace views">
+                <button class="seg-btn active" type="button" role="tab" aria-selected="true" data-fac-tab="classes">Today's Classes</button>
+                <button class="seg-btn" type="button" role="tab" aria-selected="false" data-fac-tab="diary">Teaching Diary</button>
+                <button class="seg-btn" type="button" role="tab" aria-selected="false" data-fac-tab="extra">Extra &amp; Pending</button>
+              </div>
+            </div>
+
+            <div class="fac-panel active" data-fac-panel="classes">
+              <div class="schedule-list">
+                <div class="schedule-row">
+                  <span class="time-col">09:30</span>
+                  <div class="class-col">
+                    <strong>CS401 · Database Management</strong>
+                    <small>CSE-A · Room 204 · Timetable slot</small>
+                  </div>
+                  <span class="badge-ok">Marked</span>
+                </div>
+                <div class="schedule-row highlight">
+                  <span class="time-col">11:15</span>
+                  <div class="class-col">
+                    <strong>CS403 · Computer Networks</strong>
+                    <small>CSE-B · Lab 02 · Attendance ready</small>
+                  </div>
+                  <span class="badge-blue">In session</span>
+                </div>
+                <div class="schedule-row">
+                  <span class="time-col">14:00</span>
+                  <div class="class-col">
+                    <strong>CS405 · Software Engineering</strong>
+                    <small>CSE-A · Room 208 · Upcoming</small>
+                  </div>
+                  <span class="badge-muted">Scheduled</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="fac-panel" data-fac-panel="diary" hidden>
+              <div class="diary-box">
+                <div class="diary-entry">
+                  <span class="diary-tag">Unit III · Topic Covered</span>
+                  <strong>Normalization &amp; Functional Dependencies</strong>
+                  <p>Completed 3NF and BCNF examples with class exercise review.</p>
+                </div>
+                <div class="diary-entry">
+                  <span class="diary-tag">Unit II · Lab Session</span>
+                  <strong>TCP/IP Socket Configuration</strong>
+                  <p>Guided student batch through client-server handshake lab.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="fac-panel" data-fac-panel="extra" hidden>
+              <div class="extra-grid">
+                <div class="mini-stat">
+                  <span>Pending Attendance</span>
+                  <strong>1 Class</strong>
+                  <small>Due before 5:00 PM</small>
+                </div>
+                <div class="mini-stat">
+                  <span>Extra Classes</span>
+                  <strong>2 Logged</strong>
+                  <small>Remedial &amp; Lab makeup</small>
+                </div>
+                <div class="mini-stat full">
+                  <span>Section Attendance Performance</span>
+                  <div class="progress-bar"><span style="--w: 88%"></span></div>
+                  <small>88% average across assigned subjects</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="split-copy reveal">
+          <div class="eyebrow">FACULTY WORKSPACE</div>
+          <h2 id="facultyHeading">Give faculty more<br><span class="text-blue">time to teach.</span></h2>
+          <p>Every teaching workflow lives in one uncluttered workspace—from checking today's timetable and marking attendance to updating the teaching diary and logging extra classes.</p>
+          <ul class="check-list">
+            <li>Today's classes and structured timetable view</li>
+            <li>Integrated teaching diary for syllabus tracking</li>
+            <li>Streamlined extra class and makeup session workflows</li>
+            <li>Clear visibility into pending attendance &amp; performance</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION D: FEE MANAGEMENT -->
+    <section class="section" id="fees" aria-labelledby="feesHeading">
+      <div class="wrap split-grid">
+        <div class="split-copy reveal">
+          <div class="eyebrow">FEE MANAGEMENT</div>
+          <h2 id="feesHeading">Fee operations.<br><span class="text-blue">Clear at every step.</span></h2>
+          <p>Organize fee structures, track installment schedules, and give administrators instant clarity on paid and pending balances without manual reconciliation.</p>
+          <ul class="check-list">
+            <li>Structured tuition, lab, and exam fee categories</li>
+            <li>Installment tracking with clear paid vs. pending status</li>
+            <li>Individual student fee records and history</li>
+            <li>Administrative collection summaries for reporting</li>
+          </ul>
+        </div>
+
+        <div class="split-visual reveal">
+          <div class="preview-card fee-card">
+            <div class="preview-head">
+              <div>
+                <strong>Fee Collection Overview</strong>
+                <span>Illustrative Term Summary</span>
+              </div>
+              <span class="status-chip">Term Cycle</span>
+            </div>
+
+            <div class="fee-summary-grid">
+              <div class="fee-metric">
+                <small>Collected</small>
+                <strong>84.0%</strong>
+                <div class="progress-bar"><span style="--w: 84%"></span></div>
+              </div>
+              <div class="fee-metric">
+                <small>Pending Balance</small>
+                <strong>16.0%</strong>
+                <div class="progress-bar pending"><span style="--w: 16%"></span></div>
+              </div>
+            </div>
+
+            <div class="fee-table">
+              <div class="fee-row fee-row-head">
+                <span>Fee Category</span>
+                <span>Installments</span>
+                <span>Status</span>
+              </div>
+              <div class="fee-row">
+                <span>Tuition Fee · Sem IV</span>
+                <span>2 / 2 Paid</span>
+                <span class="badge-ok">Cleared</span>
+              </div>
+              <div class="fee-row">
+                <span>Laboratory &amp; Library</span>
+                <span>1 / 1 Paid</span>
+                <span class="badge-ok">Cleared</span>
+              </div>
+              <div class="fee-row">
+                <span>Examination Fee</span>
+                <span>Installment 2</span>
+                <span class="badge-warn">Due</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION E: CAMPUS MANAGEMENT (Orchid-inspired sticky + gliding cards) -->
+    <section class="section section-navy" id="campus" aria-labelledby="campusHeading">
+      <div class="navy-ambient" aria-hidden="true"></div>
+      <div class="wrap orchid-layout">
+        <div class="orchid-sticky reveal">
+          <div class="eyebrow eyebrow-light">CAMPUS MANAGEMENT</div>
+          <h2 id="campusHeading">One connected view of<br><span class="text-sky">your institution.</span></h2>
+          <p>Unite student records, faculty operations, attendance, fee administration, and parent visibility under one cohesive architecture.</p>
+          <div class="orchid-meta-pill">Unified JITSAMS Architecture</div>
+        </div>
+
+        <div class="orchid-stack">
+          <article class="pillar-card reveal" style="--stagger: 0ms">
+            <span class="pillar-num">01 · CORE RECORDS</span>
+            <h3>Student Records</h3>
+            <p>Maintain structured student profiles, roll numbers (HTNO), department enrollments, and academic history in one place.</p>
+          </article>
+          <article class="pillar-card reveal" style="--stagger: 80ms">
+            <span class="pillar-num">02 · TEACHING FLOW</span>
+            <h3>Faculty &amp; Academics</h3>
+            <p>Connect timetables, teaching diaries, attendance logs, and extra class workflows across every department.</p>
+          </article>
+          <article class="pillar-card reveal" style="--stagger: 160ms">
+            <span class="pillar-num">03 · COLLECTIONS</span>
+            <h3>Fee Administration</h3>
+            <p>Link student profiles directly to fee structures, installment tracking, and clear administrative summaries.</p>
+          </article>
+          <article class="pillar-card reveal" style="--stagger: 240ms">
+            <span class="pillar-num">04 · FAMILY ACCESS</span>
+            <h3>Parent Portal Access</h3>
+            <p>Give parents dedicated, secure access using student roll numbers and registered mobile numbers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION F: ANALYTICS AND INSIGHTS -->
+    <section class="section section-surface" id="analytics" aria-labelledby="analyticsHeading">
+      <div class="wrap split-grid split-reverse">
+        <div class="split-visual reveal">
+          <div class="preview-card analytics-card">
+            <div class="preview-head">
+              <div>
+                <strong>Institutional Insights</strong>
+                <span>Department &amp; Fee Summary (Sample)</span>
+              </div>
+              <span class="dash-tag">Snapshot</span>
+            </div>
+
+            <div class="analytics-body">
+              <div class="analytics-bars">
+                <div class="abar-row">
+                  <span>Computer Science</span>
+                  <div class="abar-track"><i style="--w: 91%"></i></div>
+                  <strong>91%</strong>
+                </div>
+                <div class="abar-row">
+                  <span>Electronics (ECE)</span>
+                  <div class="abar-track"><i style="--w: 87%"></i></div>
+                  <strong>87%</strong>
+                </div>
+                <div class="abar-row">
+                  <span>Information Tech</span>
+                  <div class="abar-track"><i style="--w: 93%"></i></div>
+                  <strong>93%</strong>
+                </div>
+                <div class="abar-row">
+                  <span>Mechanical Engg</span>
+                  <div class="abar-track"><i style="--w: 82%"></i></div>
+                  <strong>82%</strong>
+                </div>
+              </div>
+
+              <div class="analytics-rings">
+                <div class="mini-ring-card">
+                  <svg class="ring-svg sm" viewBox="0 0 84 84" aria-hidden="true">
+                    <circle class="ring-track" cx="42" cy="42" r="34" />
+                    <circle class="ring-fill" cx="42" cy="42" r="34" style="--p: 89" />
+                  </svg>
+                  <div>
+                    <strong>89%</strong>
+                    <small>Attendance Avg</small>
+                  </div>
+                </div>
+                <div class="mini-ring-card">
+                  <svg class="ring-svg sm" viewBox="0 0 84 84" aria-hidden="true">
+                    <circle class="ring-track" cx="42" cy="42" r="34" />
+                    <circle class="ring-fill" cx="42" cy="42" r="34" style="--p: 84" />
+                  </svg>
+                  <div>
+                    <strong>84%</strong>
+                    <small>Fee Progress</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="split-copy reveal">
+          <div class="eyebrow">ANALYTICS &amp; INSIGHTS</div>
+          <h2 id="analyticsHeading">From information to<br><span class="text-blue">better decisions.</span></h2>
+          <p>Turn daily operational records into clear, readable summaries. Spot attendance trends early, review fee collection progress, and compare department-level performance effortlessly.</p>
+          <ul class="check-list">
+            <li>Department-level attendance and academic summaries</li>
+            <li>Clear fee collection and pending balance visualizations</li>
+            <li>Export-ready administrative reporting workflows</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION G: ONE EXPERIENCE ACROSS DEVICES -->
+    <section class="section" id="about" aria-labelledby="devicesHeading">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <div class="eyebrow">RESPONSIVE BY DESIGN</div>
+          <h2 id="devicesHeading">Your campus.<br><span class="text-blue">Wherever work happens.</span></h2>
+          <p>Whether reviewing reports from an administrative desktop, marking attendance on a tablet in class, or checking updates on mobile, JITSAMS adapts cleanly to every screen.</p>
+        </div>
+
+        <div class="devices-stage reveal" aria-label="Desktop, tablet, and mobile responsive previews">
+          <div class="device-desktop">
+            <div class="device-bar"><span></span><span></span><span></span></div>
+            <div class="device-screen-desktop">
+              <div class="d-side"></div>
+              <div class="d-main">
+                <div class="d-top"></div>
+                <div class="d-cards"><span></span><span></span><span></span></div>
+                <div class="d-chart"></div>
+              </div>
+            </div>
+            <span class="device-label">Desktop · Admin &amp; Analytics</span>
+          </div>
+
+          <div class="device-tablet">
+            <div class="device-screen-tablet">
+              <div class="t-head">Faculty Schedule</div>
+              <div class="t-row"></div>
+              <div class="t-row active"></div>
+              <div class="t-row"></div>
+            </div>
+            <span class="device-label">Tablet · Classroom</span>
+          </div>
+
+          <div class="device-mobile">
+            <div class="m-notch"></div>
+            <div class="device-screen-mobile">
+              <div class="m-head">JITSAMS</div>
+              <div class="m-pill">92.4% Attendance</div>
+              <div class="m-card"></div>
+              <div class="m-card"></div>
+            </div>
+            <span class="device-label">Mobile · Student &amp; Parent</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ & SUPPORT -->
+    <section class="section section-surface" id="faqSection" aria-labelledby="faqHeading">
+      <div class="wrap faq-grid">
+        <div class="faq-intro reveal">
+          <div class="eyebrow">QUESTIONS &amp; CONTACT</div>
+          <h2 id="faqHeading">Built for clarity.<br><span class="text-blue">Ready to talk?</span></h2>
+          <p>Have questions about deploying JITSAMS for your institution or want a guided walkthrough with the Flasic Labs team?</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:hello@flasiclabs.com?subject=JITSAMS%20Campus%20Platform%20Inquiry">
+              Email Flasic Labs
+            </a>
+            <button class="btn btn-secondary" type="button" id="copyEmailBtn" data-email="hello@flasiclabs.com">
+              Copy hello@flasiclabs.com
+            </button>
+          </div>
+          <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="faq-list reveal" id="faq">
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              What does JITSAMS by Flasic Labs manage?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              <p>JITSAMS brings together college attendance, faculty schedules and teaching diaries, student information, fee management, parent portal access, and institutional reporting in one connected system.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              Who can sign in to JITSAMS?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              <p>JITSAMS supports unified Student and Staff sign-in using institutional email credentials, alongside a dedicated Parent Portal using the student roll number (HTNO) and registered mobile number.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              Does it work on mobile phones and slower networks?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Yes. Both the Flasic Labs website and JITSAMS are designed to be responsive across desktop, tablet, and mobile devices with lightweight assets and clean performance.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              How do we access the live JITSAMS application?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Click "Open JITSAMS" anywhere on this page to launch the deployed portal directly at jitsams.vercel.app.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION H: FINAL CTA -->
+    <section class="section final-cta-section" aria-labelledby="finalCtaHeading">
+      <div class="wrap">
+        <div class="cta-banner reveal">
+          <div class="cta-glow" aria-hidden="true"></div>
+          <div class="eyebrow eyebrow-light">FLASIC LABS · JITSAMS</div>
+          <h2 id="finalCtaHeading">Make your campus work as one.</h2>
+          <p>Bring your institution's essential operations into one connected digital experience.</p>
+          <div class="cta-actions">
+            <a class="btn btn-white" href="https://jitsams.vercel.app/" target="_blank" rel="noopener noreferrer">
+              Explore JITSAMS
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a class="btn btn-outline-light" href="#contact">
+              Contact Flasic Labs
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT OUR TEAM (Untitled UI-inspired institutional contact form) -->
+    <section class="section contact-team-section" id="contact" aria-labelledby="contactTeamHeading">
+      <div class="contact-grid-bg" aria-hidden="true"></div>
+      <div class="wrap contact-team-wrap">
+        <div class="section-head center reveal">
+          <div class="eyebrow">CONTACT OUR TEAM</div>
+          <h2 id="contactTeamHeading">Contact our team</h2>
+          <p>Looking to deploy Flasic Labs AMS for your college or organization? Tell us about your campus and we'll help you get started.</p>
+        </div>
+
+        <div class="contact-split reveal">
+          <form class="contact-form" id="orgContactForm" novalidate>
+            <div class="form-row-2">
+              <div class="form-field">
+                <label for="firstName">First name</label>
+                <input id="firstName" name="firstName" type="text" placeholder="First name" autocomplete="given-name" required>
+              </div>
+              <div class="form-field">
+                <label for="lastName">Last name</label>
+                <input id="lastName" name="lastName" type="text" placeholder="Last name" autocomplete="family-name" required>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="orgName">Institution / Organization</label>
+              <input id="orgName" name="orgName" type="text" placeholder="e.g. ABC Institute of Technology" autocomplete="organization" required>
+            </div>
+
+            <div class="form-field">
+              <label for="workEmail">Work email</label>
+              <input id="workEmail" name="workEmail" type="email" placeholder="you@institution.edu" autocomplete="email" required>
+            </div>
+
+            <div class="form-field">
+              <label for="phoneNumber">Phone number</label>
+              <div class="phone-input-group">
+                <select id="phoneCode" name="phoneCode" aria-label="Country code">
+                  <option value="+91" selected>IN (+91)</option>
+                  <option value="+1">US (+1)</option>
+                  <option value="+44">UK (+44)</option>
+                  <option value="+971">AE (+971)</option>
+                </select>
+                <input id="phoneNumber" name="phoneNumber" type="tel" placeholder="98765 43210" autocomplete="tel-national">
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" rows="4" placeholder="Tell us about your student count, departments, or timeline..." required></textarea>
+            </div>
+
+            <button class="btn btn-primary btn-submit" type="submit">Send message</button>
+
+            <div class="form-status" id="contactFormStatus" role="status" aria-live="polite" hidden>
+              <p id="contactFormStatusText"></p>
+              <div class="form-status-actions" id="formStatusActions" hidden>
+                <a class="btn btn-primary btn-sm" id="openMailAppLink" href="mailto:hello@flasiclabs.com">Open in email app</a>
+                <button class="btn btn-secondary btn-sm" type="button" id="copyInquiryBtn">Copy formatted inquiry</button>
+              </div>
+            </div>
+          </form>
+
+          <aside class="contact-aside" aria-label="Direct contact options">
+            <div class="contact-info-block">
+              <h3>Chat with us</h3>
+              <p>Reach our product &amp; onboarding team directly.</p>
+              <ul class="contact-links">
+                <li>
+                  <a href="mailto:hello@flasiclabs.com?subject=Flasic%20Labs%20AMS%20Inquiry">
+                    <span aria-hidden="true">✉</span>
+                    <span>Shoot us an email</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://jitsams.vercel.app/" target="_blank" rel="noopener noreferrer">
+                    <span aria-hidden="true">↗</span>
+                    <span>Open live JITSAMS portal</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="contact-info-block">
+              <h3>Email directly</h3>
+              <p>Send institutional RFPs or onboarding questions anytime.</p>
+              <a class="contact-direct-link" href="mailto:hello@flasiclabs.com">hello@flasiclabs.com</a>
+            </div>
+
+            <div class="contact-info-block">
+              <h3>Onboarding hours</h3>
+              <p>Monday – Saturday, 9:00 AM – 6:00 PM IST</p>
+              <span class="contact-badge">Built for colleges &amp; universities</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a class="brand" href="#home" aria-label="Flasic Labs Home">
+            <img src="flasic-logo.png" alt="Flasic Labs" width="65" height="68" loading="lazy" decoding="async">
+          </a>
+          <p>Building connected digital ecosystems that simplify how educational institutions operate every day.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <a href="#platform">Connected Campus</a>
+          <a href="#features">Attendance</a>
+          <a href="#solutions">Faculty Workspace</a>
+          <a href="#fees">Fee Management</a>
+        </div>
+        <div class="footer-col">
+          <h4>Ecosystem</h4>
+          <a href="#campus">Campus Operations</a>
+          <a href="#analytics">Analytics &amp; Insights</a>
+          <a href="#about">Cross-Device Access</a>
+          <a href="https://jitsams.vercel.app/" target="_blank" rel="noopener noreferrer">Open JITSAMS ↗</a>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <a href="mailto:hello@flasiclabs.com">hello@flasiclabs.com</a>
+          <a href="#contact">FAQs</a>
+          <a href="#home">Back to top ↑</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Flasic Labs. All rights reserved.</span>
+        <span>JITSAMS — Integrated College Management Platform</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
