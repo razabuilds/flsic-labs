@@ -27,7 +27,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 94px;
+  scroll-padding-top: 80px;
   -webkit-text-size-adjust: 100%;
 }
 
@@ -118,7 +118,7 @@ button {
 }
 
 .nav {
-  height: 82px;
+  height: 68px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -2335,11 +2335,11 @@ button {
   }
 
   .nav {
-    height: 72px;
+    height: 64px;
   }
 
   .brand img {
-    height: 52px;
+    height: 50px;
   }
 
   .nav-actions .btn {
@@ -2352,7 +2352,7 @@ button {
 
   .nav-links {
     position: fixed;
-    top: 72px;
+    top: 64px;
     left: 0;
     right: 0;
     background: #fff;
@@ -3845,7 +3845,7 @@ button {
   justify-self: center;
   display: grid;
   place-items: center;
-  padding: 20px 26px;
+  padding: 16px 26px;
   border-radius: 22px;
   background: rgba(255, 255, 255, 0.92);
   border: 1px solid rgba(20, 92, 255, 0.22);
@@ -3879,11 +3879,11 @@ button {
   position: relative;
   display: grid;
   place-items: center;
-  gap: 6px;
+  gap: 4px;
 }
 
 .cap-hub-inner img {
-  height: 54px;
+  height: 92px;
   width: auto;
   object-fit: contain;
 }
