@@ -1,5 +1,7 @@
 .vercel
 .DS_Store
 Thumbs.db
+supabase/.temp
+
 
 .vercel

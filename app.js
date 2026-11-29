@@ -603,17 +603,21 @@
     }
   }
 
-  // Organization Contact Form (formatted mailto link + copyable inquiry)
+  // Organization Contact Form (saves directly to 1klass Supabase + email fallback)
+  const SUPABASE_URL = 'https://ngmcdyjcqqrgjzsqplsl.supabase.co';
+  const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5nbWNkeWpjcXFyZ2p6c3FwbHNsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU1MTc1ODUsImV4cCI6MjExMTA5MzU4NX0.rbi7sQ1xzcr6JDN1m2i8M-0EGVmoTQvy8rMY-87AZRQ';
+
   const orgContactForm = document.getElementById('orgContactForm');
   const contactFormStatus = document.getElementById('contactFormStatus');
   const contactFormStatusText = document.getElementById('contactFormStatusText');
   const formStatusActions = document.getElementById('formStatusActions');
   const openMailAppLink = document.getElementById('openMailAppLink');
   const copyInquiryBtn = document.getElementById('copyInquiryBtn');
+  const submitBtn = orgContactForm?.querySelector('.btn-submit');
   let lastFormattedInquiry = '';
 
   if (orgContactForm && contactFormStatus && contactFormStatusText) {
-    orgContactForm.addEventListener('submit', (e) => {
+    orgContactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
       const firstName = (document.getElementById('firstName')?.value || '').trim();
       const lastName = (document.getElementById('lastName')?.value || '').trim();
@@ -632,28 +636,68 @@
       }
 
       const fullName = [firstName, lastName].filter(Boolean).join(' ');
-      const phoneText = phoneNumber ? `${phoneCode} ${phoneNumber}` : 'Not provided';
+      const phoneText = phoneNumber ? `${phoneCode} ${phoneNumber}` : '';
 
       lastFormattedInquiry = [
         `Name: ${fullName}`,
         `Institution / Organization: ${orgName}`,
         `Work Email: ${workEmail}`,
-        `Phone: ${phoneText}`,
+        `Phone: ${phoneText || 'Not provided'}`,
         '',
         `Message:`,
         message
       ].join('\n');
 
-      const subject = encodeURIComponent(`1klass AMS Inquiry — ${orgName}`);
+      const subject = encodeURIComponent(`1klass Inquiry — ${orgName}`);
       const body = encodeURIComponent(lastFormattedInquiry);
       if (openMailAppLink) {
         openMailAppLink.href = `mailto:hello@1klass.com?subject=${subject}&body=${body}`;
       }
 
-      contactFormStatus.hidden = false;
-      contactFormStatus.classList.remove('error');
-      contactFormStatusText.textContent = 'Your inquiry is ready to send to hello@1klass.com. Open your email app or copy the formatted message below.';
-      if (formStatusActions) formStatusActions.hidden = false;
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+      }
+
+      try {
+        const res = await fetch(`${SUPABASE_URL}/rest/v1/contact_inquiries`, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            apikey: SUPABASE_ANON_KEY,
+            Authorization: `Bearer ${SUPABASE_ANON_KEY}`,
+            Prefer: 'return=minimal'
+          },
+          body: JSON.stringify({
+            first_name: firstName,
+            last_name: lastName || null,
+            organization: orgName,
+            work_email: workEmail,
+            phone: phoneText || null,
+            message
+          })
+        });
+
+        if (!res.ok) {
+          throw new Error(`HTTP ${res.status}`);
+        }
+
+        orgContactForm.reset();
+        contactFormStatus.hidden = false;
+        contactFormStatus.classList.remove('error');
+        contactFormStatusText.textContent = 'Thank you! Your details have been submitted to 1klass. Our team will reach out shortly.';
+        if (formStatusActions) formStatusActions.hidden = true;
+      } catch {
+        contactFormStatus.hidden = false;
+        contactFormStatus.classList.add('error');
+        contactFormStatusText.textContent = 'Could not save automatically right now. You can open your email app or copy your formatted inquiry below.';
+        if (formStatusActions) formStatusActions.hidden = false;
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Send message';
+        }
+      }
     });
 
     if (copyInquiryBtn) {
