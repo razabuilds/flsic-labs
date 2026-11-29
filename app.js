@@ -359,7 +359,7 @@
   const copyFeedback = document.getElementById('copyFeedback');
   if (copyBtn && copyFeedback) {
     copyBtn.addEventListener('click', async () => {
-      const email = copyBtn.dataset.email || 'hello@flasiclabs.com';
+      const email = copyBtn.dataset.email || 'hello@1klass.com';
       try {
         await navigator.clipboard.writeText(email);
         copyFeedback.textContent = `Copied ${email} to clipboard.`;
@@ -372,7 +372,7 @@
     });
   }
 
-  // Cinematic Flasic Labs AMS Browser Showcase
+  // Cinematic 1klass AMS Browser Showcase
   const showcaseFrame = document.getElementById('showcaseFrame');
   const amsShell = document.getElementById('amsShell');
   const demoCursor = document.getElementById('demoCursor');
@@ -398,10 +398,10 @@
   const showcasePlayText = document.getElementById('showcasePlayText');
 
   const sceneMeta = [
-    { url: 'admin/dashboard', role: 'Admin Portal', title: 'Flasic Labs Admin', sub: 'Dashboard' },
-    { url: 'faculty/today-classes', role: 'Faculty Portal', title: 'Flasic Labs Faculty', sub: 'Today Classes' },
-    { url: 'faculty/timetable', role: 'Faculty Portal', title: 'Flasic Labs Timetable', sub: 'My Timetable' },
-    { url: 'admin/fees', role: 'Accounts & Audit', title: 'Flasic Labs Admin', sub: 'Fees & Accounts' }
+    { url: 'admin/dashboard', role: 'Admin Portal', title: '1klass Admin', sub: 'Dashboard' },
+    { url: 'faculty/today-classes', role: 'Faculty Portal', title: '1klass Faculty', sub: 'Today Classes' },
+    { url: 'faculty/timetable', role: 'Faculty Portal', title: '1klass Timetable', sub: 'My Timetable' },
+    { url: 'admin/fees', role: 'Accounts & Audit', title: '1klass Admin', sub: 'Fees & Accounts' }
   ];
 
   let currentScene = 0;
@@ -644,15 +644,15 @@
         message
       ].join('\n');
 
-      const subject = encodeURIComponent(`Flasic Labs AMS Inquiry — ${orgName}`);
+      const subject = encodeURIComponent(`1klass AMS Inquiry — ${orgName}`);
       const body = encodeURIComponent(lastFormattedInquiry);
       if (openMailAppLink) {
-        openMailAppLink.href = `mailto:hello@flasiclabs.com?subject=${subject}&body=${body}`;
+        openMailAppLink.href = `mailto:hello@1klass.com?subject=${subject}&body=${body}`;
       }
 
       contactFormStatus.hidden = false;
       contactFormStatus.classList.remove('error');
-      contactFormStatusText.textContent = 'Your inquiry is ready to send to hello@flasiclabs.com. Open your email app or copy the formatted message below.';
+      contactFormStatusText.textContent = 'Your inquiry is ready to send to hello@1klass.com. Open your email app or copy the formatted message below.';
       if (formStatusActions) formStatusActions.hidden = false;
     });
 
@@ -661,9 +661,9 @@
         if (!lastFormattedInquiry) return;
         try {
           await navigator.clipboard.writeText(lastFormattedInquiry);
-          contactFormStatusText.textContent = 'Formatted inquiry copied! Send it anytime to hello@flasiclabs.com.';
+          contactFormStatusText.textContent = 'Formatted inquiry copied! Send it anytime to hello@1klass.com.';
         } catch {
-          contactFormStatusText.textContent = 'Please email your details directly to hello@flasiclabs.com.';
+          contactFormStatusText.textContent = 'Please email your details directly to hello@1klass.com.';
         }
       });
     }

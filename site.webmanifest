@@ -1,0 +1,17 @@
+{
+  "name": "1klass",
+  "short_name": "1klass",
+  "description": "1klass — Connected Campus & Academic Management Ecosystem",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#1A5EEB",
+  "icons": [
+    {
+      "src": "assets/1klass-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
