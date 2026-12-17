@@ -197,10 +197,10 @@
     });
   }
 
-  // Dark / Light Mode Toggle + Reusable 3D Particle Background
-  const themeToggleBtn = document.getElementById('themeToggle');
+  // Permanent Dark Mode + Reusable 3D Particle Background
   const brandLogos = document.querySelectorAll('.brand img, .cap-hub-inner img');
-  let currentTheme = rootEl.classList.contains('theme-dark') ? 'dark' : 'light';
+  rootEl.classList.add('theme-dark');
+  const currentTheme = 'dark';
 
   const KlassBg = window.KlassBackground;
   const klassBg = KlassBg ? new KlassBg({
@@ -210,27 +210,10 @@
   }) : null;
   window.klassBg = klassBg;
 
-  const applyThemeUI = (theme) => {
-    currentTheme = theme;
-    const isDark = theme === 'dark';
-    rootEl.classList.toggle('theme-dark', isDark);
-    if (klassBg) klassBg.setTheme(theme);
-    if (themeToggleBtn) {
-      themeToggleBtn.setAttribute('aria-pressed', String(isDark));
-      themeToggleBtn.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
-    }
-    brandLogos.forEach((img) => {
-      img.setAttribute('src', isDark ? 'assets/1klass-logo-dark.svg' : 'assets/1klass-logo.svg');
-    });
-    try { localStorage.setItem('1klass-theme', theme); } catch {}
-  };
-  applyThemeUI(currentTheme);
-
-  if (themeToggleBtn) {
-    themeToggleBtn.addEventListener('click', () => {
-      applyThemeUI(currentTheme === 'dark' ? 'light' : 'dark');
-    });
-  }
+  brandLogos.forEach((img) => {
+    img.setAttribute('src', 'assets/1klass-logo-dark.svg');
+  });
+  try { localStorage.setItem('1klass-theme', 'dark'); } catch {}
 
   // =========================================================================
   // EXPERIENCE 1: AUTOMATIC MOTION PRODUCT DASHBOARD (7 SCREENS)
