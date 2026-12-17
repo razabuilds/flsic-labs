@@ -1,0 +1,20 @@
+{
+  "name": "1klass-intro-studio",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Isolated cinematic intro development workspace for 1klass",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5179",
+    "build": "vite build",
+    "preview": "vite preview --port 5180"
+  },
+  "dependencies": {
+    "@rive-app/canvas": "^2.24.0",
+    "gsap": "^3.12.7",
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}

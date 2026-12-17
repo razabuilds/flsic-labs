@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1klass Intro Studio — Hybrid Video + WebGL Experience</title>
+</head>
+<body>
+  <div id="introStudioRoot" class="studio-shell">
+    <!-- Layer 1: Live 1klass Website Hero (revealed cleanly at Scene 07 handoff) -->
+    <div id="liveSiteStage" class="live-site-stage" aria-hidden="true"></div>
+
+    <!-- Layer 2: Original Higgsfield Video Footage -->
+    <video
+      id="introVideo"
+      class="studio-video"
+      src="/higgsfield-intro.mp4"
+      playsinline
+      muted
+      preload="auto"
+    ></video>
+
+    <!-- Layer 3: Three.js WebGL Logo / Particle Explosion / 1K Topographic Vortex -->
+    <canvas id="introWebGLCanvas" class="studio-webgl" aria-hidden="true"></canvas>
+
+    <!-- Layer 4: Custom GSAP Logo Reveal & Impact Shockwave Overlay -->
+    <div id="introStageOverlay" class="studio-stage-overlay"></div>
+
+    <!-- Isolated Studio Playback & Scene Preview HUD -->
+    <aside id="studioControls" class="studio-hud" aria-label="Intro Studio Controls"></aside>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

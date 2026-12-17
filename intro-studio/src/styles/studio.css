@@ -1,0 +1,224 @@
+:root {
+  --bg-void: #040914;
+  --brand-cobalt: #1a5eeb;
+  --brand-cyan: #38bdf8;
+  --brand-mint: #34d399;
+  --text-ice: #f8fafc;
+  --text-muted: #94a3b8;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--bg-void);
+  color: var(--text-ice);
+  font-family: var(--font-sans);
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.studio-shell {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: #040914;
+}
+
+/* Layer 1: Actual Live 1klass Website (read-only iframe) */
+.live-site-stage {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.live-hero-iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+/* Layer 2: Original Higgsfield Video Footage */
+.studio-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 2;
+  opacity: 0;
+  pointer-events: none;
+  background: #040914;
+}
+
+/* Layer 3: Three.js WebGL Particle Stage */
+.studio-webgl {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  z-index: 3;
+  pointer-events: none;
+}
+
+/* Layer 4: Custom Logo & Shockwave Overlay */
+.studio-stage-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scene-layer {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.logo-spotlight {
+  position: absolute;
+  top: -10%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(680px, 90vw);
+  height: 95%;
+  background: conic-gradient(from 180deg at 50% 0%, transparent 150deg, rgba(56, 189, 248, 0.2) 176deg, rgba(255, 255, 255, 0.16) 180deg, rgba(56, 189, 248, 0.2) 184deg, transparent 210deg);
+  pointer-events: none;
+  opacity: 0;
+}
+
+.official-logo-wrap {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.official-logo-svg {
+  width: clamp(240px, 30vw, 370px);
+  height: auto;
+  filter: drop-shadow(0 0 38px rgba(26, 94, 235, 0.55));
+}
+
+.impact-shockwave {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 3px solid #38bdf8;
+  box-shadow: 0 0 36px rgba(56, 189, 248, 0.85), inset 0 0 24px rgba(26, 94, 235, 0.65);
+  transform: translate(-50%, -50%) scale(0.2);
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Studio HUD */
+.studio-hud {
+  position: fixed;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: min(1020px, calc(100vw - 24px));
+  padding: 10px 14px;
+  border-radius: 16px;
+  background: rgba(8, 15, 32, 0.90);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.hud-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.hud-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.hud-btn {
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  background: rgba(15, 23, 42, 0.85);
+  color: var(--text-ice);
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-size: 11.5px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: border-color 180ms ease, background-color 180ms ease;
+}
+
+.hud-btn:hover,
+.hud-btn.is-active {
+  border-color: var(--brand-cyan);
+  background: rgba(26, 94, 235, 0.28);
+}
+
+.hud-btn--primary {
+  background: var(--brand-cobalt);
+  border-color: var(--brand-cobalt);
+}
+
+.hud-select {
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  background: rgba(15, 23, 42, 0.95);
+  color: var(--text-ice);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 11.5px;
+  font-family: inherit;
+}
+
+.hud-progress-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hud-scrubber {
+  flex: 1;
+  accent-color: #38bdf8;
+  cursor: pointer;
+}
+
+.hud-status {
+  font-size: 11px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  color: var(--brand-mint);
+  min-width: 195px;
+}
+
+@media (max-width: 720px) {
+  .hud-status { min-width: auto; }
+}
