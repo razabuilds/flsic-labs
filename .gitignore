@@ -4,3 +4,4 @@ Thumbs.db
 supabase/.temp
 intro-studio/node_modules
 intro-studio/dist
+intro-studio/.vite

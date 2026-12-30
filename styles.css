@@ -3318,3 +3318,52 @@ html.js-motion .module-panel.is-active .module-copy > *:nth-child(6) { transitio
   }
   .demo-cursor { display: none !important; }
 }
+
+/* Site Footer */
+.site-footer {
+  position: relative;
+  z-index: 4;
+  border-top: 1px solid rgba(148, 163, 184, 0.16);
+  background: rgba(4, 9, 20, 0.92);
+  padding: 28px 0 34px;
+}
+
+.site-footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.site-footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.site-footer-copy {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.site-footer-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.site-footer-links a {
+  color: #93c5fd;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.site-footer-links a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}

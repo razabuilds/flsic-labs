@@ -16,13 +16,15 @@
 
   const heroHeaderBoundEl = document.getElementById('hero');
   const ecoHeaderBoundEl = document.getElementById('ecosystem');
+  const footerHeaderBoundEl = document.getElementById('siteFooter');
   const syncHeader = () => {
     if (!header) return;
     header.classList.toggle('scrolled', window.scrollY > 14);
     const vh = Math.max(1, window.innerHeight);
     const inHero = heroHeaderBoundEl ? heroHeaderBoundEl.getBoundingClientRect().bottom > 110 : window.scrollY < vh * 0.7;
-    const inFooter = ecoHeaderBoundEl ? ecoHeaderBoundEl.getBoundingClientRect().top <= vh * 0.35 : false;
-    const shouldShow = inHero || inFooter;
+    const inEco = ecoHeaderBoundEl ? ecoHeaderBoundEl.getBoundingClientRect().top <= vh * 0.35 : false;
+    const inFooter = footerHeaderBoundEl ? footerHeaderBoundEl.getBoundingClientRect().top < vh : false;
+    const shouldShow = inHero || inEco || inFooter;
     header.classList.toggle('is-hidden', !shouldShow);
     header.setAttribute('aria-hidden', String(!shouldShow));
     if (!shouldShow) closeMenu();
